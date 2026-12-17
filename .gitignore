@@ -1,5 +1,8 @@
 __pycache__/
 *.pyc
 dist-metrics/
+agent_memory/
+.AI_CONTEXT/
+.agents/
 .DS_Store
 Thumbs.db

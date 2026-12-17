@@ -24,7 +24,7 @@
 
 ### 🛡️ About Me
 
-> I chose the college path to pursue a major in cybersecurity, which might be seen as a disadvantage compared to other university students. However, I remain undeterred and determined to demonstrate my dedication and effort at my current level and have been recognized by many people.
+> Cybersecurity & DevOps Engineer focused on practical defense, SOC operations, and automated security infrastructure. I build end-to-end threat detection pipelines, DFIR enrichment workflows, and hardened containerized systems aligned with ISO/IEC 27001 and TCVN 11930 standards.
 
 ---
 
@@ -39,7 +39,7 @@
 - Threat Intelligence & Hunting
 - Incident Triage & Forensics (DFIR)
 - ISO 27001 / TCVN 11930 Compliance
-- System & Container Hardening
+- Linux & Container Hardening
 
 </td>
 <td width="33%" valign="top">
@@ -47,19 +47,19 @@
 #### 🚀 DevOps & Infrastructure
 - Single-Command Docker Stacks
 - CI/CD Pipeline Automation
-- Multi-Tenant Nginx Proxy & SSL
+- Nginx Reverse Proxy & SSL
 - Linux Server Administration
-- Self-Hosted Enterprise Services
+- Self-Hosted Security Platforms
 
 </td>
 <td width="33%" valign="top">
 
-#### ⚡ Automation & AI Systems
-- Event-Driven SOAR & Workflows (`n8n`)
-- Offline LLM & RAG Security Assistants
-- Scripting & Tooling (Python / Go / Bash)
-- Automated Media Pipelines (FFmpeg)
-- Rapid Prototyping & System Integration
+#### ⚡ SOAR & Security Automation
+- Event-Driven SOAR Workflows (`n8n`)
+- Automated IOC Feeds & Firewall Sync
+- Offline LLM & RAG Compliance Auditing
+- Python & Bash Security Tooling
+- Log Parsing & SIEM Integration
 
 </td>
 </tr>
@@ -70,35 +70,24 @@
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
+  <img src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white" />
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
 
 ---
 
-### 📂 Featured Projects & Practical Impact
+### 📂 Featured Security & DevSecOps Engineering
 
-#### 🛡️ Cybersecurity, SOC & Threat Intelligence
-
-| Project | Access | Real-World Problem Solved & Impact | Tech Stack |
+| System / Project | Access | Operational Problem Solved & Real-World Impact | Core Stack |
 |:---|:---:|:---|:---|
-| **[CyberAI-Assessment](https://github.com/NghiaDinh03/CyberAI-Assessment-project)** | `Public` | Automates ISO 27001 & TCVN 11930 compliance gap assessments with evidence verification and an offline-capable Multi-Model RAG Chatbot so enterprises can audit security posture without leaking sensitive data to external clouds. | `Python` `Next.js` `Local LLM` `RAG` |
-| **SOC Fusion Center & SOAR** | `Private` | Centralizes multi-source SOC alerts, interactive ThreatMap monitoring, SOAR automated playbooks, and end-to-end incident case management integrated with TheHive & MISP to cut analyst triage time. | `Go` `Next.js` `TheHive` `SOAR` |
-| **Multi-Tenant DFIR IOC Server** | `Private` | Automates threat feed ingestion from Cyble/OSINT, classifies malicious IPs by GeoIP country, and serves dynamic multi-tenant firewall blocklists with automated rollback backups and `n8n` sync. | `PHP` `Nginx` `n8n` `Docker` |
-| **ELK SIEM & Hayabusa Forensics** | `Private` | Single-command containerized ELK SIEM stack paired with automated Kibana dashboards and Hayabusa Windows Event Log forensic timelines for rapid breach investigation. | `Elasticsearch` `Kibana` `Hayabusa` `Docker` |
-
-#### ⚡ DevOps, Automation & Product Engineering
-
-| Project | Access | Real-World Problem Solved & Impact | Tech Stack |
-|:---|:---:|:---|:---|
-| **[DevSecOps Interactive Lab Portal](https://github.com/NghiaDinh03/DevSecOps_Tutorials_Vietnamese-version)** | `Public` | Hands-on Vietnamese DevSecOps training platform combining structured guides with a browser-based `xterm.js` container terminal so engineers practice Linux/Docker/CI-CD directly in real isolated labs. | `Docker` `Node.js` `React` `Linux` |
-| **[n8n Production Cluster](https://github.com/NghiaDinh03/NCS_n8n_prd_version)** | `Public` | Production-ready `n8n` automation cluster pre-wired with NocoDB, Redis queue workers, PostgreSQL, and SSL-enabled Nginx Reverse Proxy for reliable enterprise workflow orchestration. | `Docker Compose` `n8n` `Nginx` `SSL` |
-| **[Cybersecurity 3D Portfolio](https://github.com/NghiaDinh03/portfolio)** | `Public` | High-performance interactive 3D engineering portfolio and bilingual technical blog showcasing security research and architecture write-ups. | `Vue 3` `Three.js` `TailwindCSS` |
-| **[PhoBERT Vietnamese Chatbot](https://github.com/NghiaDinh03/phobert-chatbot)** | `Public` | Vietnamese natural language understanding and conversational Q&A engine built on fine-tuned PhoBERT transformer embeddings. | `Python` `PhoBERT` `PyTorch` |
-| **Captive Wi-Fi & Odoo ERP Stack** | `Private` | Unifies captive portal Wi-Fi marketing with Odoo POS/ERP and automated `n8n` customer retention flows for retail/F&B operations. | `Odoo` `Python` `n8n` `Docker` |
-| **Automated Vietsub Media Pipeline** | `Private` | Eliminates manual subtitling by chaining speech-to-text, context-aware AI translation, and FFmpeg hardware subtitle burning into one automated `n8n` pipeline. | `n8n` `FFmpeg` `Python` `LLM` |
+| **[CyberAI-Assessment](https://github.com/NghiaDinh03/CyberAI-Assessment-project)** | `Public` | Automates ISO 27001 & TCVN 11930 compliance gap assessments with evidence verification and an offline-ready Multi-Model RAG Assistant so organizations can audit security controls without exposing sensitive data to external clouds. | `Python` `RAG` `ISO 27001` `Docker` |
+| **[DevSecOps Interactive Lab Portal](https://github.com/NghiaDinh03/DevSecOps_Tutorials_Vietnamese-version)** | `Public` | Practical Vietnamese DevSecOps training portal integrating guided security labs with a browser-based `xterm.js` container terminal for hands-on Linux hardening, Docker, and CI/CD execution. | `Docker` `Linux` `CI/CD` `DevSecOps` |
+| **SOC Fusion Center & Incident Response** | `Private` | Centralizes multi-source SOC alerts, ThreatMap monitoring, automated SOAR playbooks, and end-to-end case investigation integrated with TheHive and MISP to accelerate analyst triage. | `TheHive` `MISP` `ELK` `SOAR` |
+| **Multi-Tenant DFIR IOC Collection Server** | `Private` | Ingests threat intelligence feeds (Cyble/OSINT), enriches malicious IPs by GeoIP country, and serves dynamic multi-tenant firewall blocklists via Nginx with automated `n8n` synchronization and rollback backups. | `Threat Intel` `Nginx` `n8n` `Docker` |
+| **ELK SIEM & Hayabusa Forensics Node** | `Private` | Containerized single-node ELK SIEM pipeline with automated Kibana data views and Hayabusa Windows Event Log forensic timeline analysis for rapid incident investigation. | `Elasticsearch` `Kibana` `Hayabusa` `Docker` |
+| **Enterprise n8n & SOAR Automation Cluster** | `Private` | Production-grade `n8n` automation cluster deployed with Redis queue workers, PostgreSQL, NocoDB audit tables, and SSL-terminated Nginx Reverse Proxy for 24/7 security and infrastructure workflows. | `Docker Compose` `n8n` `Nginx` `SSL` |
 
 <br/>
 

@@ -1,114 +1,110 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:0ea5e9&height=220&section=header&text=Nghĩa%20Đinh&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Security%20Engineer%20%E2%80%A2%20SOC%20Analyst%20%E2%80%A2%20DevOps%20Engineer&descSize=16&descAlignY=60&descColor=bae6fd"/>
+<img width="100%" src="./assets/hero-banner.svg" alt="Nghĩa Đinh — Security · SOC · DevSecOps Engineer" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1500&color=38BDF8&center=true&vCenter=true&width=620&lines=Security+Engineer+%E2%80%A2+SOC+Analyst+%E2%80%A2+DevOps+Engineer;Always+Learning+%26+Building!)](https://git.io/typing-svg)
+<br/>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/nghiadu03/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://NghiaDinh03.github.io/portfolio" target="_blank">
+    <img src="https://img.shields.io/badge/PORTFOLIO-0284C7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   &nbsp;
-  <a href="https://NghiaDinh03.github.io/portfolio" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-0284C7?style=for-the-badge&logo=react&logoColor=white" alt="Portfolio" />
+  <a href="https://www.linkedin.com/in/nghiadu03/" target="_blank">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="mailto:nghiadu03@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
 </div>
 
----
-
-### 🛡️ About Me
-
-> I chose the college path to pursue a major in cybersecurity, which might be seen as a disadvantage compared to other university students. However, I remain undeterred and determined to demonstrate my dedication and effort at my current level and have been recognized by many people.
+> **Engineering Mindset:** I pursued a focused, hands-on path in cybersecurity and systems engineering, proving technical depth through real-world SOC pipelines, hardened containerized infrastructure, and production automation systems.
 
 ---
 
-### ⚙️ Core Specializations & Engineering Scope
+### ⚡ Core Engineering Domains
 
-<table align="center" width="100%">
+<table width="100%">
 <tr>
-<td width="33%" valign="top">
+<td width="33.3%" valign="top">
 
-#### 🔒 Security & SOC
-- Security Operations (SOC)
-- Threat Intelligence & Hunting
-- Incident Triage & Analysis
-- ISO 27001 / TCVN 11930 Standards
-- Security Hardening Basics
+#### 🛡️ Security Operations & DFIR
+- SOC Alert Triage & Case Management
+- Threat Intelligence & IOC Enrichment
+- Windows Event Forensics (Hayabusa)
+- ISO/IEC 27001 & TCVN 11930 Auditing
+- Linux & Container Hardening
 
 </td>
-<td width="33%" valign="top">
+<td width="33.3%" valign="top">
 
-#### 🚀 DevOps & Cloud
-- CI/CD Pipeline Automation
-- Docker Containerization
-- Nginx Reverse Proxy & SSL
+#### 🚀 DevSecOps & Infrastructure
+- Single-Command Docker Compose Stacks
+- Multi-Tenant Nginx Reverse Proxy & SSL
+- CI/CD Pipeline & GitOps Automation
+- Self-Hosted Enterprise Services
 - Linux Server Administration
-- Infrastructure Setup Basics
 
 </td>
-<td width="33%" valign="top">
+<td width="33.3%" valign="top">
 
-#### ⚡ Automation & Vibe Coding
-- Vibe Coding & AI-Assisted Workflows
-- Event-Driven Automation (n8n)
-- Scripting (Python / Bash)
-- Automated Media Pipelines (FFmpeg)
-- Rapid Prototyping with AI Agents
+#### 🤖 AI Systems & SOAR Automation
+- Offline LLM & Hybrid RAG Architectures
+- Event-Driven SOAR Playbooks (`n8n`)
+- Automated Media & STT/TTS Pipelines
+- Python / Go / TypeScript Tooling
+- Custom C++/Qt Desktop Engineering
 
 </td>
 </tr>
 </table>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-0D1117?style=flat-square&logo=linux&logoColor=FCC624" />
+  <img src="https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=2496ED" />
+  <img src="https://img.shields.io/badge/Nginx-0D1117?style=flat-square&logo=nginx&logoColor=009639" />
+  <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB" />
+  <img src="https://img.shields.io/badge/Go-0D1117?style=flat-square&logo=go&logoColor=00ADD8" />
+  <img src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3178C6" />
+  <img src="https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vue.js-0D1117?style=flat-square&logo=vuedotjs&logoColor=4FC08D" />
+  <img src="https://img.shields.io/badge/n8n-0D1117?style=flat-square&logo=n8n&logoColor=EA4B71" />
+  <img src="https://img.shields.io/badge/Elasticsearch-0D1117?style=flat-square&logo=elasticsearch&logoColor=005571" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-0D1117?style=flat-square&logo=githubactions&logoColor=2088FF" />
 </p>
 
 ---
 
-### 📂 Featured Projects & Engineering Work
+### 📂 Flagship Engineering Work
 
-#### 🛡️ Cybersecurity & Threat Intelligence
+#### 🛡️ Cybersecurity, SIEM/SOAR & Threat Intelligence
 
-| Project | Status | Description | Tech Stack |
+| System / Repository | Visibility | Architecture & Engineering Scope | Stack |
 |:---|:---:|:---|:---|
-| **[CyberAI-Assessment](https://github.com/NghiaDinh03/CyberAI-Assessment-project)** | `Public` | AI-Powered Cybersecurity Assessment Platform with Multi-Model RAG Chatbot, aligned with ISO 27001 / TCVN 11930. | `Python` `RAG` `AI/LLM` `ISO 27001` |
-| **IOC Threat Intelligence Engine** | `Private` | Automated Threat Intelligence ingestion, IOC parsing, and enrichment pipeline for cyber threat feeds. | `Python` `Threat Intel` `Cyble` `SOC` |
-| **SOC Fusion Center & Incident Response** | `Private` | Centralized SOC alert monitoring, event analysis, and case management integration with TheHive. | `TheHive` `ELK` `Incident Response` |
-| **ELK SIEM & Forensics Node** | `Private` | Containerized ELK Stack deployment for log centralization and Hayabusa Windows event forensic analysis. | `Docker` `Elasticsearch` `Kibana` `Hayabusa` |
-| **Ethical Hacking & Defense Labs** | `Private` | Hands-on laboratory environments for vulnerability research, network penetration testing, and defensive controls. | `Linux` `Network Security` `Lab` |
+| **[CyberAI-Assessment](https://github.com/NghiaDinh03/CyberAI-Assessment-project)** | `Public` | Offline-ready GRC & Cybersecurity Assessment Platform with Hybrid RAG Chatbot, evidence verification, and ISO 27001 / TCVN 11930 compliance scoring. | `Python` `Next.js` `Local LLM` `RAG` |
+| **SOC Fusion Center & SOAR** | `Private` | Centralized SOC alert monitoring, ThreatMap visualization, SOAR playbooks, and incident investigation platform integrated with TheHive & MISP. | `Go` `Next.js` `TheHive` `SOAR` |
+| **DFIR Multi-Tenant IOC Server** | `Private` | Automated multi-tenant IP/IOC blocklist ingestion, GeoIP country classification, NocoDB console, and `n8n` threat feed synchronization for firewalls. | `PHP` `Nginx` `n8n` `Docker` |
+| **ELK SIEM & Hayabusa Forensics** | `Private` | Containerized single-node ELK SIEM pipeline with automated Kibana dashboards and Hayabusa Windows Event Log forensic analysis workflows. | `ELK Stack` `Hayabusa` `Docker` |
 
-#### ⚡ DevOps, Automation & Vibe Coding
+#### 🚀 DevSecOps, Automation & Platform Engineering
 
-| Project | Status | Description | Tech Stack |
-|:---|:---|:---|:---|
-| **[n8n_deploy](https://github.com/NghiaDinh03/NCS_n8n_prd_version)** | `Public` | Production-grade N8N Automation cluster with NocoDB, Backend API, Redis, and SSL-enabled Nginx Reverse Proxy. | `Docker Compose` `Nginx` `SSL` `n8n` |
-| **[DevOps-Tutorials](https://github.com/NghiaDinh03/DevSecOps_Tutorials_Vietnamese-version)** | `Public` | Practical DevOps guides, tutorials, and reproducible lab environments tailored for Vietnamese engineers. | `DevOps` `Docker` `CI/CD` `Linux` |
-| **[custom_ffmpeg_ND03](https://github.com/NghiaDinh03/custom_ffmpeg_ND03)** | `Public` | Automated Vietsub pipeline (n8n + FFmpeg + Gemini AI) for speech-to-text, translation, and subtitle burning. | `n8n` `FFmpeg` `Gemini AI` |
-| **[Cybersecurity-Portfolio](https://github.com/NghiaDinh03/portfolio)** | `Public` | Modern, high-performance digital portfolio and markdown blog engine built with Next.js. | `Next.js` `React` `TailwindCSS` |
-| **[phobert-chatbot](https://github.com/NghiaDinh03/phobert-chatbot)** | `Public` | Conversational Vietnamese Chatbot engine built on PhoBERT model for natural language understanding. | `Python` `PhoBERT` `PyTorch` |
+| System / Repository | Visibility | Architecture & Engineering Scope | Stack |
+|:---|:---:|:---|:---|
+| **[DevSecOps Interactive Lab Portal](https://github.com/NghiaDinh03/DevSecOps_Tutorials_Vietnamese-version)** | `Public` | All-in-one Vietnamese DevSecOps learning portal with browser-based `xterm.js` container terminal and live Docker lab orchestration. | `Docker` `Node.js` `React` `Linux` |
+| **[Production n8n Automation Cluster](https://github.com/NghiaDinh03/NCS_n8n_prd_version)** | `Public` | Production-grade `n8n` workflow cluster bundled with NocoDB, Redis queue workers, PostgreSQL, and SSL-terminated Nginx reverse proxy. | `Docker Compose` `n8n` `Nginx` `SSL` |
+| **[Cybersecurity 3D Portfolio](https://github.com/NghiaDinh03/portfolio)** | `Public` | Interactive 3D digital portfolio and bilingual technical blog engineered for fast static delivery on GitHub Pages. | `Vue 3` `Three.js` `TailwindCSS` |
+| **[PhoBERT Vietnamese Chatbot](https://github.com/NghiaDinh03/phobert-chatbot)** | `Public` | Conversational Vietnamese NLP chatbot engine powered by fine-tuned PhoBERT embeddings and PyTorch inference. | `Python` `PhoBERT` `PyTorch` |
+| **Captive Wi-Fi & ERP Commerce Stack** | `Private` | Integrated captive portal Wi-Fi marketing, Odoo ERP/POS customization, and automated customer engagement workflows. | `Odoo` `Python` `n8n` `Docker` |
+| **Automated Vietsub Media Pipeline** | `Private` | End-to-end speech-to-text, LLM contextual translation, and hardware-accelerated FFmpeg subtitle rendering pipeline. | `FFmpeg` `n8n` `Python` `LLM` |
 
 ---
 
-### 📈 GitHub Activity
+### 📈 Live Telemetry & Contribution Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NghiaDinh03&theme=react-dark&hide_border=true&bg_color=0D1117&color=38bdf8&line=0284c7&point=38bdf8&area=true" width="100%" alt="NghiaDinh03 Activity Graph" />
-</div>
-
-<br/>
-
-<div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:0ea5e9&height=100&section=footer"/>
+  <img width="100%" src="https://raw.githubusercontent.com/NghiaDinh03/NghiaDinh03/output/telemetry-bento.svg" alt="NghiaDinh03 Telemetry & Language Stack" />
+  <br/><br/>
+  <img width="100%" src="https://raw.githubusercontent.com/NghiaDinh03/NghiaDinh03/output/activity-graph.svg" alt="NghiaDinh03 31-Day Contribution Activity Graph" />
 </div>

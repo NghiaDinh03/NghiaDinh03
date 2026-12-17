@@ -100,14 +100,6 @@
 | **Captive Wi-Fi & Odoo ERP Stack** | `Private` | Unifies captive portal Wi-Fi marketing with Odoo POS/ERP and automated `n8n` customer retention flows for retail/F&B operations. | `Odoo` `Python` `n8n` `Docker` |
 | **Automated Vietsub Media Pipeline** | `Private` | Eliminates manual subtitling by chaining speech-to-text, context-aware AI translation, and FFmpeg hardware subtitle burning into one automated `n8n` pipeline. | `n8n` `FFmpeg` `Python` `LLM` |
 
----
-
-### 📈 GitHub Activity
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/NghiaDinh03/NghiaDinh03/output/activity-graph.svg" width="100%" alt="NghiaDinh03 Activity Graph" />
-</div>
-
 <br/>
 
 <div align="center">
